@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JK BOOK STORES - Inventory</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    .badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; color: #fff; display: inline-block; }
+    .badge-no { background: #e74c3c; }    /* Red: 0 Stock */
+    .badge-low { background: #e67e22; }   /* Orange: < 5 Stock */
+    .badge-med { background: #f39c12; }   /* Yellow: < 15 Stock */
+    .badge-ok { background: #2ecc71; }    /* Green: >= 15 Stock */
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <h1>JK BOOK STORES - Inventory Management</h1>
+    <div>
+      <a href="sell.html" class="btn btn-success" style="font-weight: bold;">🛒 Go to POS / Sell</a>
+      <a href="history.html" class="btn" style="margin-left: 5px;">📜 Transaction History</a>
+      <button class="btn btn-danger" onclick="logout()" style="margin-left: 10px;">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <h3>Add New Book</h3>
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-bottom: 20px;">
+      <input type="text" id="title" placeholder="Title">
+      <input type="text" id="author" placeholder="Author">
+      <input type="number" id="price" placeholder="Price">
+      <input type="number" id="stock" placeholder="Initial Stock">
+    </div>
+    <button class="btn btn-success" onclick="addBook()">Add Book</button>
+
+    <hr style="margin: 20px 0;">
+
+    <!-- Inventory Header & Search Option -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+      <h3>Current Stock (<span id="totalBookCount">0</span> Books)</h3>
+    </div>
+    <input type="text" id="searchBox" placeholder="🔍 Search books by title, author, or book ID..." onkeyup="filterBooks()" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 15px; margin-bottom: 15px;">
+
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>Price</th>
+          <th>Stock Qty</th>
+          <th>Stock Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="inventoryTable"></tbody>
+    </table>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/inventory.js"></script>
+</body>
+</html>

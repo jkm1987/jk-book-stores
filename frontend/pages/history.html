@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JK BOOK STORES - Sales History</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <div class="navbar">
+    <h1>JK BOOK STORES - Transaction History</h1>
+    <div>
+      <a href="inventory.html" class="btn">Inventory</a>
+      <a href="sell.html" class="btn btn-success">Go to POS</a>
+      <button class="btn btn-danger" onclick="logout()" style="margin-left: 10px;">Logout</button>
+    </div>
+  </div>
+
+  <div class="container" style="max-width: 1100px;">
+    <h2>Past Sales Transactions</h2>
+    <br>
+    <table>
+      <thead>
+        <tr>
+          <th>Date & Time</th>
+          <th>Sale ID</th>
+          <th>Customer Name</th>
+          <th>Phone</th>
+          <th>Total Amount</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="historyTable"></tbody>
+    </table>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/history.js"></script>
+</body>
+</html>

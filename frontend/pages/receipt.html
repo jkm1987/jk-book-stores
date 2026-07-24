@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JK BOOK STORES - Receipt</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    .tab-btn { padding: 10px 20px; cursor: pointer; border: none; background: #ddd; font-weight: bold; }
+    .tab-btn.active { background: #3498db; color: #fff; }
+    .receipt-box { border: 2px dashed #333; padding: 25px; background: #fff; max-width: 500px; margin: 20px auto; }
+    .action-buttons { display: flex; gap: 10px; justify-content: center; margin-top: 15px; }
+    @media print { .no-print { display: none; } .receipt-box { border: none; } }
+  </style>
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <div class="navbar no-print">
+    <h1>JK BOOK STORES - Receipt Section</h1>
+    <div>
+      <a href="sell.html" class="btn btn-success">🛒 Go to POS / Sell</a>
+      <a href="inventory.html" class="btn" style="margin-left: 5px;">📦 Go to Inventory</a>
+      <a href="history.html" class="btn" style="margin-left: 5px;">📜 Sales History</a>
+      <button class="btn btn-danger" onclick="logout()" style="margin-left: 10px;">Logout</button>
+    </div>
+  </div>
+
+  <!-- Receipt Control Box -->
+  <div class="container no-print" style="text-align: center; max-width: 550px;">
+    <!-- Toggle Customer / Store Receipt -->
+    <button id="custTab" class="tab-btn active" onclick="switchReceipt('customer')">Customer Receipt</button>
+    <button id="storeTab" class="tab-btn" onclick="switchReceipt('store')">Generate Store Copy</button>
+    <br><br>
+    
+    <!-- Print Button -->
+    <button class="btn btn-success" onclick="window.print()">🖨️ Print Receipt</button>
+
+    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+    <!-- Navigation Options After Transaction -->
+    <p style="font-weight: bold; margin-bottom: 10px; color: #555;">Where would you like to go next?</p>
+    <div class="action-buttons">
+      <a href="sell.html" class="btn btn-success" style="font-weight: bold;">🛒 Back to Sell (New Sale)</a>
+      <a href="inventory.html" class="btn" style="font-weight: bold; background: #2c3e50;">📦 Back to Inventory</a>
+    </div>
+  </div>
+
+  <!-- Printable Receipt Output -->
+  <div class="receipt-box">
+    <h2 style="text-align: center;">JK BOOK STORES</h2>
+    <p id="receiptTypeHeader" style="text-align: center; font-weight: bold; margin-bottom: 15px; color: #555;"></p>
+    <hr>
+    <div id="receiptInfo" style="margin: 15px 0;"></div>
+    <table>
+      <thead><tr><th>Book Title</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr></thead>
+      <tbody id="receiptItems"></tbody>
+    </table>
+    <br>
+    <h3 id="receiptTotal" style="text-align: right;"></h3>
+    <br>
+    <p id="receiptFooter" style="text-align: center; font-size: 12px; color: #777;"></p>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/receipt.js"></script>
+</body>
+</html>
