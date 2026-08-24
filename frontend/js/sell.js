@@ -8,10 +8,10 @@ window.onload = async () => {
 
   function getStockTag(stock) {
     if (stock === 0) return '🔴 NO STOCK';
-    if (stock < 5) return '🟠 LOW STOCK';
-    if (stock < 15) return '🟡 MEDIUM STOCK';
-    return '🟢 IN STOCK';
+    if (stock < 10) return '🟠 LOW STOCK (<10)';
+    return '🟢 AVAILABLE';
   }
+
 
   select.innerHTML = booksList.map(b => 
     `<option value="${b._id}" ${b.stock === 0 ? 'disabled' : ''}>

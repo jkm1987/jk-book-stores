@@ -2,60 +2,175 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>JK BOOK STORES - Inventory</title>
+  <title>JK BOOK STORES - Inventory & Stock Management</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
   <style>
     .badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; color: #fff; display: inline-block; }
     .badge-no { background: #e74c3c; }    /* Red: 0 Stock */
-    .badge-low { background: #e67e22; }   /* Orange: < 5 Stock */
-    .badge-med { background: #f39c12; }   /* Yellow: < 15 Stock */
-    .badge-ok { background: #2ecc71; }    /* Green: >= 15 Stock */
+    .badge-low { background: #e67e22; }   /* Orange: 1-9 Stock */
+    .badge-ok { background: #2ecc71; }    /* Green: >= 10 Stock */
+
+    .stat-card {
+      background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 15px; text-align: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .stat-card h4 { font-size: 13px; color: #7f8c8d; text-transform: uppercase; margin-bottom: 5px; }
+    .stat-card .value { font-size: 22px; font-weight: bold; color: #2c3e50; }
+
+    .filter-btn {
+      background: #ecf0f1; border: 1px solid #bdc3c7; color: #2c3e50; padding: 6px 14px;
+      border-radius: 20px; font-size: 13px; cursor: pointer; font-weight: 500; transition: all 0.2s;
+    }
+    .filter-btn:hover { background: #d5dbdb; }
+    .filter-btn.active { background: #3498db; color: #fff; border-color: #2980b9; }
+
+    .stock-btn {
+      width: 26px; height: 26px; border-radius: 4px; border: 1px solid #ccc; background: #fff;
+      font-weight: bold; font-size: 14px; cursor: pointer; line-height: 24px; text-align: center;
+    }
+    .stock-btn:hover { background: #e2e6ea; }
+
+    .alert-banner {
+      background: #fff3cd; border: 1px solid #ffeeba; color: #856404; padding: 12px 18px;
+      border-radius: 6px; margin-bottom: 20px; font-size: 14px; display: none; align-items: center; justify-content: space-between;
+    }
   </style>
 </head>
 <body>
   <div class="navbar">
-    <h1>JK BOOK STORES - Inventory Management</h1>
+    <h1>JK BOOK STORES - Inventory & Stock Management</h1>
     <div>
-      <a href="sell.html" class="btn btn-success" style="font-weight: bold;">🛒 Go to POS / Sell</a>
+      <a href="sell.html" class="btn btn-success" style="font-weight: bold;">🛒 POS / Sell</a>
       <a href="history.html" class="btn" style="margin-left: 5px;">📜 Transaction History</a>
       <button class="btn btn-danger" onclick="logout()" style="margin-left: 10px;">Logout</button>
     </div>
   </div>
 
   <div class="container">
-    <h3>Add New Book</h3>
-    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-bottom: 20px;">
-      <input type="text" id="title" placeholder="Title">
-      <input type="text" id="author" placeholder="Author">
-      <input type="number" id="price" placeholder="Price">
-      <input type="number" id="stock" placeholder="Initial Stock">
+    <!-- Stock Summary Dashboard Cards -->
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-bottom: 20px;">
+      <div class="stat-card">
+        <h4>Total Book Titles</h4>
+        <div class="value" id="statTotalTitles">0</div>
+      </div>
+      <div class="stat-card">
+        <h4>Total Items in Stock</h4>
+        <div class="value" id="statTotalQty">0</div>
+      </div>
+      <div class="stat-card" style="border-left: 4px solid #e67e22;">
+        <h4>Low Stock (< 10)</h4>
+        <div class="value" id="statLowStock" style="color: #e67e22;">0</div>
+      </div>
+      <div class="stat-card" style="border-left: 4px solid #e74c3c;">
+        <h4>No Stock (0)</h4>
+        <div class="value" id="statNoStock" style="color: #e74c3c;">0</div>
+      </div>
     </div>
-    <button class="btn btn-success" onclick="addBook()">Add Book</button>
 
-    <hr style="margin: 20px 0;">
-
-    <!-- Inventory Header & Search Option -->
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
-      <h3>Current Stock (<span id="totalBookCount">0</span> Books)</h3>
+    <!-- Dynamic Restock Alert Banner -->
+    <div id="restockAlert" class="alert-banner">
+      <span id="restockAlertText">⚠️ Restock Notice: Low stock detected!</span>
+      <button class="btn" style="padding: 4px 10px; font-size: 12px; background: #e67e22;" onclick="filterStock('low')">View Items to Order</button>
     </div>
-    <input type="text" id="searchBox" placeholder="🔍 Search books by title, author, or book ID..." onkeyup="filterBooks()" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 15px; margin-bottom: 15px;">
 
+    <!-- Add New Book Section -->
+    <div style="background: #fdfdfd; border: 1px solid #eee; padding: 15px; border-radius: 6px; margin-bottom: 20px;">
+      <h4 style="margin-bottom: 12px; color: #2c3e50;">➕ Add New Book to Inventory</h4>
+      <div style="display: grid; grid-template-columns: 2fr 1.5fr 1fr 1fr auto; gap: 10px; align-items: center;">
+        <input type="text" id="title" placeholder="Book Title">
+        <input type="text" id="author" placeholder="Author">
+        <input type="number" id="price" placeholder="Price (₹)" min="0" step="0.01">
+        <input type="number" id="stock" placeholder="Initial Stock" min="0">
+        <button class="btn btn-success" onclick="addBook()">Add Book</button>
+      </div>
+    </div>
+
+    <!-- Search & Filter Bar -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 15px;">
+      <input type="text" id="searchBox" placeholder="🔍 Search by title, author, or ID..." onkeyup="filterBooks()" style="flex: 1; min-width: 250px; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px;">
+      
+      <div style="display: flex; gap: 6px;">
+        <button class="filter-btn active" id="filter-all" onclick="filterStock('all')">All Books</button>
+        <button class="filter-btn" id="filter-no" onclick="filterStock('no')">🔴 No Stock (0)</button>
+        <button class="filter-btn" id="filter-low" onclick="filterStock('low')">🟠 Low Stock (<10)</button>
+        <button class="filter-btn" id="filter-ok" onclick="filterStock('ok')">🟢 Available (≥10)</button>
+      </div>
+    </div>
+
+    <!-- Inventory Table -->
     <table>
       <thead>
         <tr>
           <th>Title</th>
           <th>Author</th>
           <th>Price</th>
-          <th>Stock Qty</th>
-          <th>Stock Status</th>
-          <th>Actions</th>
+          <th style="width: 170px;">Stock Quantity</th>
+          <th>Status</th>
+          <th style="width: 220px;">Stock Actions</th>
         </tr>
       </thead>
       <tbody id="inventoryTable"></tbody>
     </table>
   </div>
 
+  <!-- Restock Modal -->
+  <div id="restockModal" class="modal">
+    <div class="modal-content" style="text-align: left; width: 400px;">
+      <h3 style="margin-bottom: 15px; color: #1a252f; text-align: center;">📦 Order / Add New Stock</h3>
+      <p style="margin-bottom: 10px; font-size: 14px;" id="restockBookTitle">Book Title</p>
+      <p style="margin-bottom: 15px; font-size: 13px; color: #7f8c8d;">Current Stock: <strong id="restockCurrentStock">0</strong></p>
+      
+      <div class="form-group">
+        <label>Select Quick Add Quantity:</label>
+        <div style="display: flex; gap: 8px; margin-bottom: 10px;">
+          <button class="btn" style="flex:1; background:#e0e0e0; color:#333;" onclick="setRestockQty(5)">+5</button>
+          <button class="btn" style="flex:1; background:#e0e0e0; color:#333;" onclick="setRestockQty(10)">+10</button>
+          <button class="btn" style="flex:1; background:#e0e0e0; color:#333;" onclick="setRestockQty(25)">+25</button>
+          <button class="btn" style="flex:1; background:#e0e0e0; color:#333;" onclick="setRestockQty(50)">+50</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Or Enter Quantity to Add:</label>
+        <input type="number" id="restockQtyInput" min="1" placeholder="Enter quantity to add">
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+        <button class="btn btn-success" style="flex: 1; margin-right: 5px;" onclick="confirmRestock()">Add to Stock</button>
+        <button class="btn btn-danger" style="flex: 1; margin-left: 5px;" onclick="closeRestockModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Book Modal -->
+  <div id="editModal" class="modal">
+    <div class="modal-content" style="text-align: left; width: 420px;">
+      <h3 style="margin-bottom: 15px; color: #1a252f; text-align: center;">✏️ Edit Book Details</h3>
+      <input type="hidden" id="editBookId">
+      <div class="form-group">
+        <label>Title</label>
+        <input type="text" id="editTitle">
+      </div>
+      <div class="form-group">
+        <label>Author</label>
+        <input type="text" id="editAuthor">
+      </div>
+      <div class="form-group">
+        <label>Price (₹)</label>
+        <input type="number" id="editPrice" step="0.01" min="0">
+      </div>
+      <div class="form-group">
+        <label>Stock Quantity</label>
+        <input type="number" id="editStock" min="0">
+      </div>
+      <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+        <button class="btn btn-success" style="flex: 1; margin-right: 5px;" onclick="saveBookEdit()">Save Changes</button>
+        <button class="btn btn-danger" style="flex: 1; margin-left: 5px;" onclick="closeEditModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
   <script src="../js/config.js"></script>
   <script src="../js/inventory.js"></script>
 </body>
-</html>
+</html>

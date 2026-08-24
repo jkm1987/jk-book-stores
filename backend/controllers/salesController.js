@@ -2,7 +2,7 @@ const { readData, writeData } = require('../config/db');
 
 exports.completeSale = (req, res) => {
   try {
-    const { customerName, customerPhone, items, totalAmount } = req.body;
+    const { customerName, customerPhone, customerAddress, items, subtotal, gstAmount, cstAmount, totalAmount } = req.body;
     const db = readData();
 
     // Deduct stock for each item sold
@@ -13,12 +13,21 @@ exports.completeSale = (req, res) => {
       }
     }
 
+    const calculatedSubtotal = subtotal !== undefined ? subtotal : items.reduce((sum, i) => sum + (i.subtotal || i.price * i.quantity), 0);
+    const calculatedGst = gstAmount !== undefined ? gstAmount : calculatedSubtotal * 0.05;
+    const calculatedCst = cstAmount !== undefined ? cstAmount : calculatedSubtotal * 0.02;
+    const calculatedTotal = totalAmount !== undefined ? totalAmount : (calculatedSubtotal + calculatedGst + calculatedCst);
+
     const newSale = {
       _id: 'SALE_' + Date.now(),
       customerName,
       customerPhone,
+      customerAddress: customerAddress || 'N/A',
       items,
-      totalAmount,
+      subtotal: calculatedSubtotal,
+      gstAmount: calculatedGst,
+      cstAmount: calculatedCst,
+      totalAmount: calculatedTotal,
       paymentMethod: 'QR Code Scan',
       paymentStatus: 'COMPLETED',
       createdAt: new Date().toISOString()
@@ -28,6 +37,17 @@ exports.completeSale = (req, res) => {
     writeData(db);
 
     res.status(201).json({ saleId: newSale._id });
+
+  } catch (err) {
+    res.status(500).json({ message: err.message });
+  }
+};
+
+exports.getAllSales = (req, res) => {
+  try {
+    const db = readData();
+    const sales = (db.sales || []).sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+    res.json(sales);
   } catch (err) {
     res.status(500).json({ message: err.message });
   }
@@ -43,4 +63,4 @@ exports.getSaleById = (req, res) => {
   } catch (err) {
     res.status(500).json({ message: err.message });
   }
-};
+};

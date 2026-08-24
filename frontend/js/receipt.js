@@ -29,9 +29,11 @@ function switchReceipt(type) {
     document.getElementById('receiptFooter').innerText = 'Verified Transaction - Store Copy';
   }
 
-  const subtotal = currentSale.subtotal || currentSale.totalAmount;
-  const gst = currentSale.gstAmount || 0;
-  const cst = currentSale.cstAmount || 0;
+  const itemsSubtotal = (currentSale.items || []).reduce((sum, i) => sum + (i.subtotal || i.price * i.quantity), 0);
+  const subtotal = currentSale.subtotal !== undefined ? currentSale.subtotal : (itemsSubtotal || currentSale.totalAmount);
+  const gst = currentSale.gstAmount !== undefined ? currentSale.gstAmount : (subtotal * 0.05);
+  const cst = currentSale.cstAmount !== undefined ? currentSale.cstAmount : (subtotal * 0.02);
+
 
   document.getElementById('receiptInfo').innerHTML = `
     <p><strong>Receipt ID:</strong> ${currentSale._id}</p>

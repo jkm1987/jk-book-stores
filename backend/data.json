@@ -8,12 +8,22 @@
     {
       "_id": "1784926920601",
       "username": "Jajati",
-      "password": "jajati@2026"
+      "password": "$2a$10$MBi7Ws0lfBE3SWghG1amSOdOBmuvZSnUJBC4gw1E/mQrUYoxDHFEW"
     },
     {
       "_id": "1784927805917",
       "username": "admin",
       "password": "admin123"
+    },
+    {
+      "_id": "1785177317353",
+      "username": "Jarvis",
+      "password": "$2a$10$k.7RZFFLn6ysFGSJGnJ6Z.rEzA1HQT58MKfjP9YO8ODXAF24tg.DC"
+    },
+    {
+      "_id": "1787603303557",
+      "username": "testresetuser",
+      "password": "$2a$10$nUS9lKp4UFIR9kMUUPX61.lnQ4UIvOAzSW3NHUjtSuXBBovg4LUNi"
     }
   ],
   "books": [
@@ -21,2101 +31,2101 @@
       "_id": "1",
       "title": "[School] Mathematics - Class 1",
       "author": "Arihant Experts",
-      "price": 233.0,
-      "stock": 28
+      "price": 233,
+      "stock": 24
     },
     {
       "_id": "2",
       "title": "[School] Physics - Class 2",
       "author": "SL Arora",
-      "price": 637.0,
+      "price": 637,
       "stock": 33
     },
     {
       "_id": "3",
       "title": "[School] Chemistry - Class 3",
       "author": "SL Arora",
-      "price": 427.0,
+      "price": 427,
       "stock": 37
     },
     {
       "_id": "4",
       "title": "[School] Biology - Class 4",
       "author": "R.S. Aggarwal",
-      "price": 431.0,
+      "price": 431,
       "stock": 41
     },
     {
       "_id": "5",
       "title": "[School] English Literature - Class 5",
       "author": "SL Arora",
-      "price": 518.0,
+      "price": 518,
       "stock": 48
     },
     {
       "_id": "6",
       "title": "[School] English Grammar - Class 6",
       "author": "NCERT / R.D. Sharma",
-      "price": 220.0,
-      "stock": 45
+      "price": 220,
+      "stock": 44
     },
     {
       "_id": "7",
       "title": "[School] History - Class 7",
       "author": "Arihant Experts",
-      "price": 645.0,
+      "price": 645,
       "stock": 28
     },
     {
       "_id": "8",
       "title": "[School] Geography - Class 8",
       "author": "NCERT / R.D. Sharma",
-      "price": 180.0,
+      "price": 180,
       "stock": 20
     },
     {
       "_id": "9",
       "title": "[School] Civics - Class 9",
       "author": "SL Arora",
-      "price": 288.0,
+      "price": 288,
       "stock": 23
     },
     {
       "_id": "10",
       "title": "[School] Economics - Class 10",
       "author": "Pradeep Publications",
-      "price": 599.0,
+      "price": 599,
       "stock": 27
     },
     {
       "_id": "11",
       "title": "[School] Computer Applications - Class 11",
       "author": "S. Chand Editorial",
-      "price": 462.0,
+      "price": 462,
       "stock": 31
     },
     {
       "_id": "12",
       "title": "[School] Environmental Science - Class 12",
       "author": "Arihant Experts",
-      "price": 533.0,
+      "price": 533,
       "stock": 42
     },
     {
       "_id": "13",
       "title": "[School] Hindi Sahitya - Class 1",
       "author": "S. Chand Editorial",
-      "price": 397.0,
+      "price": 397,
       "stock": 44
     },
     {
       "_id": "14",
       "title": "[School] Social Studies - Class 2",
       "author": "Arihant Experts",
-      "price": 568.0,
+      "price": 568,
       "stock": 33
     },
     {
       "_id": "15",
       "title": "[School] Mathematics - Class 3",
       "author": "Oswaal Books Editorial",
-      "price": 563.0,
+      "price": 563,
       "stock": 31
     },
     {
       "_id": "16",
       "title": "[School] Physics - Class 4",
       "author": "NCERT / R.D. Sharma",
-      "price": 154.0,
+      "price": 154,
       "stock": 31
     },
     {
       "_id": "17",
       "title": "[School] Chemistry - Class 5",
       "author": "NCERT / R.D. Sharma",
-      "price": 477.0,
+      "price": 477,
       "stock": 31
     },
     {
       "_id": "18",
       "title": "[School] Biology - Class 6",
       "author": "SL Arora",
-      "price": 587.0,
+      "price": 587,
       "stock": 45
     },
     {
       "_id": "19",
       "title": "[School] English Literature - Class 7",
       "author": "Oswaal Books Editorial",
-      "price": 644.0,
+      "price": 644,
       "stock": 35
     },
     {
       "_id": "20",
       "title": "[School] English Grammar - Class 8",
       "author": "Pradeep Publications",
-      "price": 415.0,
+      "price": 415,
       "stock": 34
     },
     {
       "_id": "21",
       "title": "[School] History - Class 9",
       "author": "SL Arora",
-      "price": 608.0,
+      "price": 608,
       "stock": 29
     },
     {
       "_id": "22",
       "title": "[School] Geography - Class 10",
       "author": "Pradeep Publications",
-      "price": 385.0,
+      "price": 385,
       "stock": 18
     },
     {
       "_id": "23",
       "title": "[School] Civics - Class 11",
       "author": "Arihant Experts",
-      "price": 294.0,
+      "price": 294,
       "stock": 17
     },
     {
       "_id": "24",
       "title": "[School] Economics - Class 12",
       "author": "S. Chand Editorial",
-      "price": 150.0,
+      "price": 150,
       "stock": 38
     },
     {
       "_id": "25",
       "title": "[School] Computer Applications - Class 1",
       "author": "S. Chand Editorial",
-      "price": 266.0,
+      "price": 266,
       "stock": 24
     },
     {
       "_id": "26",
       "title": "[School] Environmental Science - Class 2",
       "author": "Arihant Experts",
-      "price": 155.0,
+      "price": 155,
       "stock": 39
     },
     {
       "_id": "27",
       "title": "[School] Hindi Sahitya - Class 3",
       "author": "R.S. Aggarwal",
-      "price": 374.0,
+      "price": 374,
       "stock": 23
     },
     {
       "_id": "28",
       "title": "[School] Social Studies - Class 4",
       "author": "Arihant Experts",
-      "price": 475.0,
+      "price": 475,
       "stock": 41
     },
     {
       "_id": "29",
       "title": "[School] Mathematics - Class 5",
       "author": "NCERT / R.D. Sharma",
-      "price": 222.0,
-      "stock": 19
+      "price": 222,
+      "stock": 18
     },
     {
       "_id": "30",
       "title": "[School] Physics - Class 6",
       "author": "SL Arora",
-      "price": 338.0,
+      "price": 338,
       "stock": 24
     },
     {
       "_id": "31",
       "title": "[School] Chemistry - Class 7",
       "author": "Arihant Experts",
-      "price": 288.0,
+      "price": 288,
       "stock": 21
     },
     {
       "_id": "32",
       "title": "[School] Biology - Class 8",
       "author": "SL Arora",
-      "price": 601.0,
+      "price": 601,
       "stock": 18
     },
     {
       "_id": "33",
       "title": "[School] English Literature - Class 9",
       "author": "NCERT / R.D. Sharma",
-      "price": 337.0,
+      "price": 337,
       "stock": 25
     },
     {
       "_id": "34",
       "title": "[School] English Grammar - Class 10",
       "author": "SL Arora",
-      "price": 531.0,
+      "price": 531,
       "stock": 20
     },
     {
       "_id": "35",
       "title": "[School] History - Class 11",
       "author": "Oswaal Books Editorial",
-      "price": 164.0,
+      "price": 164,
       "stock": 19
     },
     {
       "_id": "36",
       "title": "[School] Geography - Class 12",
       "author": "S. Chand Editorial",
-      "price": 316.0,
+      "price": 316,
       "stock": 23
     },
     {
       "_id": "37",
       "title": "[School] Civics - Class 1",
       "author": "Pradeep Publications",
-      "price": 512.0,
+      "price": 512,
       "stock": 20
     },
     {
       "_id": "38",
       "title": "[School] Economics - Class 2",
       "author": "SL Arora",
-      "price": 184.0,
+      "price": 184,
       "stock": 19
     },
     {
       "_id": "39",
       "title": "[School] Computer Applications - Class 3",
       "author": "Arihant Experts",
-      "price": 170.0,
+      "price": 170,
       "stock": 22
     },
     {
       "_id": "40",
       "title": "[School] Environmental Science - Class 4",
       "author": "Pradeep Publications",
-      "price": 166.0,
+      "price": 166,
       "stock": 32
     },
     {
       "_id": "41",
       "title": "[School] Hindi Sahitya - Class 5",
       "author": "Arihant Experts",
-      "price": 304.0,
+      "price": 304,
       "stock": 26
     },
     {
       "_id": "42",
       "title": "[School] Social Studies - Class 6",
       "author": "Pradeep Publications",
-      "price": 475.0,
+      "price": 475,
       "stock": 30
     },
     {
       "_id": "43",
       "title": "[School] Mathematics - Class 7",
       "author": "S. Chand Editorial",
-      "price": 569.0,
+      "price": 569,
       "stock": 46
     },
     {
       "_id": "44",
       "title": "[School] Physics - Class 8",
       "author": "R.S. Aggarwal",
-      "price": 441.0,
+      "price": 441,
       "stock": 40
     },
     {
       "_id": "45",
       "title": "[School] Chemistry - Class 9",
       "author": "Arihant Experts",
-      "price": 451.0,
+      "price": 451,
       "stock": 37
     },
     {
       "_id": "46",
       "title": "[School] Biology - Class 10",
       "author": "NCERT / R.D. Sharma",
-      "price": 587.0,
+      "price": 587,
       "stock": 28
     },
     {
       "_id": "47",
       "title": "[School] English Literature - Class 11",
       "author": "Pradeep Publications",
-      "price": 577.0,
+      "price": 577,
       "stock": 15
     },
     {
       "_id": "48",
       "title": "[School] English Grammar - Class 12",
       "author": "NCERT / R.D. Sharma",
-      "price": 374.0,
+      "price": 374,
       "stock": 35
     },
     {
       "_id": "49",
       "title": "[School] History - Class 1",
       "author": "R.S. Aggarwal",
-      "price": 393.0,
+      "price": 393,
       "stock": 38
     },
     {
       "_id": "50",
       "title": "[School] Geography - Class 2",
       "author": "Oswaal Books Editorial",
-      "price": 646.0,
+      "price": 646,
       "stock": 25
     },
     {
       "_id": "51",
       "title": "[School] Civics - Class 3",
       "author": "Oswaal Books Editorial",
-      "price": 363.0,
+      "price": 363,
       "stock": 42
     },
     {
       "_id": "52",
       "title": "[School] Economics - Class 4",
       "author": "Pradeep Publications",
-      "price": 156.0,
+      "price": 156,
       "stock": 36
     },
     {
       "_id": "53",
       "title": "[School] Computer Applications - Class 5",
       "author": "Oswaal Books Editorial",
-      "price": 209.0,
+      "price": 209,
       "stock": 18
     },
     {
       "_id": "54",
       "title": "[School] Environmental Science - Class 6",
       "author": "NCERT / R.D. Sharma",
-      "price": 253.0,
+      "price": 253,
       "stock": 32
     },
     {
       "_id": "55",
       "title": "[School] Hindi Sahitya - Class 7",
       "author": "SL Arora",
-      "price": 568.0,
+      "price": 568,
       "stock": 49
     },
     {
       "_id": "56",
       "title": "[School] Social Studies - Class 8",
       "author": "SL Arora",
-      "price": 569.0,
+      "price": 569,
       "stock": 46
     },
     {
       "_id": "57",
       "title": "[School] Mathematics - Class 9",
       "author": "SL Arora",
-      "price": 172.0,
+      "price": 172,
       "stock": 19
     },
     {
       "_id": "58",
       "title": "[School] Physics - Class 10",
       "author": "S. Chand Editorial",
-      "price": 263.0,
+      "price": 263,
       "stock": 42
     },
     {
       "_id": "59",
       "title": "[School] Chemistry - Class 11",
       "author": "R.S. Aggarwal",
-      "price": 456.0,
+      "price": 456,
       "stock": 45
     },
     {
       "_id": "60",
       "title": "[School] Biology - Class 12",
       "author": "R.S. Aggarwal",
-      "price": 387.0,
+      "price": 387,
       "stock": 28
     },
     {
       "_id": "61",
       "title": "[School] English Literature - Class 1",
       "author": "S. Chand Editorial",
-      "price": 276.0,
+      "price": 276,
       "stock": 50
     },
     {
       "_id": "62",
       "title": "[School] English Grammar - Class 2",
       "author": "NCERT / R.D. Sharma",
-      "price": 593.0,
+      "price": 593,
       "stock": 32
     },
     {
       "_id": "63",
       "title": "[School] History - Class 3",
       "author": "Arihant Experts",
-      "price": 501.0,
+      "price": 501,
       "stock": 41
     },
     {
       "_id": "64",
       "title": "[School] Geography - Class 4",
       "author": "R.S. Aggarwal",
-      "price": 250.0,
+      "price": 250,
       "stock": 48
     },
     {
       "_id": "65",
       "title": "[School] Civics - Class 5",
       "author": "Oswaal Books Editorial",
-      "price": 623.0,
+      "price": 623,
       "stock": 42
     },
     {
       "_id": "66",
       "title": "[School] Economics - Class 6",
       "author": "Pradeep Publications",
-      "price": 293.0,
+      "price": 293,
       "stock": 47
     },
     {
       "_id": "67",
       "title": "[School] Computer Applications - Class 7",
       "author": "Arihant Experts",
-      "price": 228.0,
+      "price": 228,
       "stock": 44
     },
     {
       "_id": "68",
       "title": "[School] Environmental Science - Class 8",
       "author": "NCERT / R.D. Sharma",
-      "price": 368.0,
+      "price": 368,
       "stock": 45
     },
     {
       "_id": "69",
       "title": "[School] Hindi Sahitya - Class 9",
       "author": "R.S. Aggarwal",
-      "price": 642.0,
+      "price": 642,
       "stock": 25
     },
     {
       "_id": "70",
       "title": "[School] Social Studies - Class 10",
       "author": "S. Chand Editorial",
-      "price": 163.0,
+      "price": 163,
       "stock": 34
     },
     {
       "_id": "71",
       "title": "[School] Mathematics - Class 11",
       "author": "SL Arora",
-      "price": 371.0,
+      "price": 371,
       "stock": 42
     },
     {
       "_id": "72",
       "title": "[School] Physics - Class 12",
       "author": "Oswaal Books Editorial",
-      "price": 519.0,
+      "price": 519,
       "stock": 30
     },
     {
       "_id": "73",
       "title": "[School] Chemistry - Class 1",
       "author": "Arihant Experts",
-      "price": 209.0,
+      "price": 209,
       "stock": 30
     },
     {
       "_id": "74",
       "title": "[School] Biology - Class 2",
       "author": "R.S. Aggarwal",
-      "price": 176.0,
+      "price": 176,
       "stock": 19
     },
     {
       "_id": "75",
       "title": "[School] English Literature - Class 3",
       "author": "S. Chand Editorial",
-      "price": 650.0,
+      "price": 650,
       "stock": 37
     },
     {
       "_id": "76",
       "title": "[School] English Grammar - Class 4",
       "author": "NCERT / R.D. Sharma",
-      "price": 583.0,
+      "price": 583,
       "stock": 36
     },
     {
       "_id": "77",
       "title": "[School] History - Class 5",
       "author": "SL Arora",
-      "price": 210.0,
+      "price": 210,
       "stock": 48
     },
     {
       "_id": "78",
       "title": "[School] Geography - Class 6",
       "author": "Oswaal Books Editorial",
-      "price": 279.0,
+      "price": 279,
       "stock": 18
     },
     {
       "_id": "79",
       "title": "[School] Civics - Class 7",
       "author": "R.S. Aggarwal",
-      "price": 542.0,
+      "price": 542,
       "stock": 28
     },
     {
       "_id": "80",
       "title": "[School] Economics - Class 8",
       "author": "R.S. Aggarwal",
-      "price": 545.0,
+      "price": 545,
       "stock": 24
     },
     {
       "_id": "81",
       "title": "[School] Computer Applications - Class 9",
       "author": "Arihant Experts",
-      "price": 283.0,
+      "price": 283,
       "stock": 15
     },
     {
       "_id": "82",
       "title": "[School] Environmental Science - Class 10",
       "author": "R.S. Aggarwal",
-      "price": 610.0,
+      "price": 610,
       "stock": 40
     },
     {
       "_id": "83",
       "title": "[School] Hindi Sahitya - Class 11",
       "author": "Pradeep Publications",
-      "price": 269.0,
+      "price": 269,
       "stock": 28
     },
     {
       "_id": "84",
       "title": "[School] Social Studies - Class 12",
       "author": "Oswaal Books Editorial",
-      "price": 509.0,
+      "price": 509,
       "stock": 22
     },
     {
       "_id": "85",
       "title": "[School] Mathematics - Class 1",
       "author": "NCERT / R.D. Sharma",
-      "price": 505.0,
+      "price": 505,
       "stock": 46
     },
     {
       "_id": "86",
       "title": "[School] Physics - Class 2",
       "author": "S. Chand Editorial",
-      "price": 287.0,
+      "price": 287,
       "stock": 36
     },
     {
       "_id": "87",
       "title": "[School] Chemistry - Class 3",
       "author": "R.S. Aggarwal",
-      "price": 609.0,
+      "price": 609,
       "stock": 26
     },
     {
       "_id": "88",
       "title": "[School] Biology - Class 4",
       "author": "Oswaal Books Editorial",
-      "price": 448.0,
+      "price": 448,
       "stock": 39
     },
     {
       "_id": "89",
       "title": "[School] English Literature - Class 5",
       "author": "SL Arora",
-      "price": 419.0,
+      "price": 419,
       "stock": 38
     },
     {
       "_id": "90",
       "title": "[School] English Grammar - Class 6",
       "author": "R.S. Aggarwal",
-      "price": 449.0,
+      "price": 449,
       "stock": 24
     },
     {
       "_id": "91",
       "title": "[School] History - Class 7",
       "author": "Oswaal Books Editorial",
-      "price": 498.0,
+      "price": 498,
       "stock": 36
     },
     {
       "_id": "92",
       "title": "[School] Geography - Class 8",
       "author": "SL Arora",
-      "price": 400.0,
+      "price": 400,
       "stock": 15
     },
     {
       "_id": "93",
       "title": "[School] Civics - Class 9",
       "author": "Pradeep Publications",
-      "price": 224.0,
+      "price": 224,
       "stock": 37
     },
     {
       "_id": "94",
       "title": "[School] Economics - Class 10",
       "author": "Oswaal Books Editorial",
-      "price": 280.0,
+      "price": 280,
       "stock": 18
     },
     {
       "_id": "95",
       "title": "[School] Computer Applications - Class 11",
       "author": "SL Arora",
-      "price": 581.0,
+      "price": 581,
       "stock": 18
     },
     {
       "_id": "96",
       "title": "[School] Environmental Science - Class 12",
       "author": "R.S. Aggarwal",
-      "price": 361.0,
+      "price": 361,
       "stock": 47
     },
     {
       "_id": "97",
       "title": "[School] Hindi Sahitya - Class 1",
       "author": "NCERT / R.D. Sharma",
-      "price": 486.0,
+      "price": 486,
       "stock": 19
     },
     {
       "_id": "98",
       "title": "[School] Social Studies - Class 2",
       "author": "Arihant Experts",
-      "price": 571.0,
+      "price": 571,
       "stock": 44
     },
     {
       "_id": "99",
       "title": "[School] Mathematics - Class 3",
       "author": "Pradeep Publications",
-      "price": 384.0,
+      "price": 384,
       "stock": 26
     },
     {
       "_id": "100",
       "title": "[School] Physics - Class 4",
       "author": "R.S. Aggarwal",
-      "price": 463.0,
+      "price": 463,
       "stock": 49
     },
     {
       "_id": "101",
       "title": "[Engineering] Data Structures & Algorithms (Computer Science)",
       "author": "Dr. B.S. Grewal",
-      "price": 905.0,
+      "price": 905,
       "stock": 13
     },
     {
       "_id": "102",
       "title": "[Engineering] Thermodynamics (Mechanical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 1243.0,
+      "price": 1243,
       "stock": 32
     },
     {
       "_id": "103",
       "title": "[Engineering] Fluid Mechanics (Civil Engg.)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 666.0,
+      "price": 666,
       "stock": 18
     },
     {
       "_id": "104",
       "title": "[Engineering] Digital Signal Processing (Electrical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 1063.0,
+      "price": 1063,
       "stock": 11
     },
     {
       "_id": "105",
       "title": "[Engineering] Control Systems (Electronics & Comm.)",
       "author": "Dr. B.S. Grewal",
-      "price": 1057.0,
+      "price": 1057,
       "stock": 33
     },
     {
       "_id": "106",
       "title": "[Engineering] VLSI Design (Information Technology)",
       "author": "Dr. R.K. Bansal",
-      "price": 728.0,
+      "price": 728,
       "stock": 23
     },
     {
       "_id": "107",
       "title": "[Engineering] Structural Analysis (AI & Machine Learning)",
       "author": "Dr. B.S. Grewal",
-      "price": 572.0,
+      "price": 572,
       "stock": 21
     },
     {
       "_id": "108",
       "title": "[Engineering] Object Oriented Programming (Data Science)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 924.0,
+      "price": 924,
       "stock": 27
     },
     {
       "_id": "109",
       "title": "[Engineering] Operating Systems (Robotics)",
       "author": "R.S. Khurmi",
-      "price": 1214.0,
+      "price": 1214,
       "stock": 23
     },
     {
       "_id": "110",
       "title": "[Engineering] Computer Networks (Chemical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 650.0,
+      "price": 650,
       "stock": 16
     },
     {
       "_id": "111",
       "title": "[Engineering] Database Management Systems (Computer Science)",
       "author": "Dr. B.S. Grewal",
-      "price": 1073.0,
+      "price": 1073,
       "stock": 25
     },
     {
       "_id": "112",
       "title": "[Engineering] Heat Transfer (Mechanical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 1226.0,
+      "price": 1226,
       "stock": 20
     },
     {
       "_id": "113",
       "title": "[Engineering] Machine Design (Civil Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 618.0,
+      "price": 618,
       "stock": 30
     },
     {
       "_id": "114",
       "title": "[Engineering] Electric Machines (Electrical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 491.0,
+      "price": 491,
       "stock": 11
     },
     {
       "_id": "115",
       "title": "[Engineering] Theory of Computation (Electronics & Comm.)",
       "author": "Korth & Sudarshan",
-      "price": 887.0,
+      "price": 887,
       "stock": 12
     },
     {
       "_id": "116",
       "title": "[Engineering] Data Structures & Algorithms (Information Technology)",
       "author": "Boylestad & Nashelsky",
-      "price": 1093.0,
+      "price": 1093,
       "stock": 35
     },
     {
       "_id": "117",
       "title": "[Engineering] Thermodynamics (AI & Machine Learning)",
       "author": "Dr. R.K. Bansal",
-      "price": 766.0,
-      "stock": 12
+      "price": 766,
+      "stock": 11
     },
     {
       "_id": "118",
       "title": "[Engineering] Fluid Mechanics (Data Science)",
       "author": "R.S. Khurmi",
-      "price": 467.0,
+      "price": 467,
       "stock": 21
     },
     {
       "_id": "119",
       "title": "[Engineering] Digital Signal Processing (Robotics)",
       "author": "Dr. B.S. Grewal",
-      "price": 1249.0,
+      "price": 1249,
       "stock": 10
     },
     {
       "_id": "120",
       "title": "[Engineering] Control Systems (Chemical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 1211.0,
+      "price": 1211,
       "stock": 20
     },
     {
       "_id": "121",
       "title": "[Engineering] VLSI Design (Computer Science)",
       "author": "Dr. B.S. Grewal",
-      "price": 805.0,
+      "price": 805,
       "stock": 26
     },
     {
       "_id": "122",
       "title": "[Engineering] Structural Analysis (Mechanical Engg.)",
       "author": "Tanenbaum & Wetherall",
-      "price": 1176.0,
+      "price": 1176,
       "stock": 32
     },
     {
       "_id": "123",
       "title": "[Engineering] Object Oriented Programming (Civil Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 625.0,
+      "price": 625,
       "stock": 33
     },
     {
       "_id": "124",
       "title": "[Engineering] Operating Systems (Electrical Engg.)",
       "author": "R.S. Khurmi",
-      "price": 503.0,
+      "price": 503,
       "stock": 20
     },
     {
       "_id": "125",
       "title": "[Engineering] Computer Networks (Electronics & Comm.)",
       "author": "R.S. Khurmi",
-      "price": 539.0,
+      "price": 539,
       "stock": 18
     },
     {
       "_id": "126",
       "title": "[Engineering] Database Management Systems (Information Technology)",
       "author": "Korth & Sudarshan",
-      "price": 461.0,
+      "price": 461,
       "stock": 30
     },
     {
       "_id": "127",
       "title": "[Engineering] Heat Transfer (AI & Machine Learning)",
       "author": "Boylestad & Nashelsky",
-      "price": 930.0,
+      "price": 930,
       "stock": 33
     },
     {
       "_id": "128",
       "title": "[Engineering] Machine Design (Data Science)",
       "author": "Dr. R.K. Bansal",
-      "price": 1069.0,
+      "price": 1069,
       "stock": 34
     },
     {
       "_id": "129",
       "title": "[Engineering] Electric Machines (Robotics)",
       "author": "Boylestad & Nashelsky",
-      "price": 643.0,
+      "price": 643,
       "stock": 17
     },
     {
       "_id": "130",
       "title": "[Engineering] Theory of Computation (Chemical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 606.0,
+      "price": 606,
       "stock": 15
     },
     {
       "_id": "131",
       "title": "[Engineering] Data Structures & Algorithms (Computer Science)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 980.0,
+      "price": 980,
       "stock": 13
     },
     {
       "_id": "132",
       "title": "[Engineering] Thermodynamics (Mechanical Engg.)",
       "author": "R.S. Khurmi",
-      "price": 706.0,
+      "price": 706,
       "stock": 21
     },
     {
       "_id": "133",
       "title": "[Engineering] Fluid Mechanics (Civil Engg.)",
       "author": "Tanenbaum & Wetherall",
-      "price": 551.0,
+      "price": 551,
       "stock": 12
     },
     {
       "_id": "134",
       "title": "[Engineering] Digital Signal Processing (Electrical Engg.)",
       "author": "Tanenbaum & Wetherall",
-      "price": 940.0,
+      "price": 940,
       "stock": 35
     },
     {
       "_id": "135",
       "title": "[Engineering] Control Systems (Electronics & Comm.)",
       "author": "R.S. Khurmi",
-      "price": 1244.0,
+      "price": 1244,
       "stock": 33
     },
     {
       "_id": "136",
       "title": "[Engineering] VLSI Design (Information Technology)",
       "author": "R.S. Khurmi",
-      "price": 586.0,
+      "price": 586,
       "stock": 31
     },
     {
       "_id": "137",
       "title": "[Engineering] Structural Analysis (AI & Machine Learning)",
       "author": "R.S. Khurmi",
-      "price": 902.0,
+      "price": 902,
       "stock": 33
     },
     {
       "_id": "138",
       "title": "[Engineering] Object Oriented Programming (Data Science)",
       "author": "Tanenbaum & Wetherall",
-      "price": 1207.0,
+      "price": 1207,
       "stock": 26
     },
     {
       "_id": "139",
       "title": "[Engineering] Operating Systems (Robotics)",
       "author": "Korth & Sudarshan",
-      "price": 1230.0,
+      "price": 1230,
       "stock": 33
     },
     {
       "_id": "140",
       "title": "[Engineering] Computer Networks (Chemical Engg.)",
       "author": "Dr. R.K. Bansal",
-      "price": 1034.0,
+      "price": 1034,
       "stock": 25
     },
     {
       "_id": "141",
       "title": "[Engineering] Database Management Systems (Computer Science)",
       "author": "Korth & Sudarshan",
-      "price": 814.0,
+      "price": 814,
       "stock": 13
     },
     {
       "_id": "142",
       "title": "[Engineering] Heat Transfer (Mechanical Engg.)",
       "author": "R.S. Khurmi",
-      "price": 1159.0,
+      "price": 1159,
       "stock": 12
     },
     {
       "_id": "143",
       "title": "[Engineering] Machine Design (Civil Engg.)",
       "author": "Dr. B.S. Grewal",
-      "price": 603.0,
+      "price": 603,
       "stock": 25
     },
     {
       "_id": "144",
       "title": "[Engineering] Electric Machines (Electrical Engg.)",
       "author": "Dr. R.K. Bansal",
-      "price": 722.0,
+      "price": 722,
       "stock": 35
     },
     {
       "_id": "145",
       "title": "[Engineering] Theory of Computation (Electronics & Comm.)",
       "author": "Boylestad & Nashelsky",
-      "price": 705.0,
+      "price": 705,
       "stock": 11
     },
     {
       "_id": "146",
       "title": "[Engineering] Data Structures & Algorithms (Information Technology)",
       "author": "Korth & Sudarshan",
-      "price": 537.0,
+      "price": 537,
       "stock": 27
     },
     {
       "_id": "147",
       "title": "[Engineering] Thermodynamics (AI & Machine Learning)",
       "author": "Dr. B.S. Grewal",
-      "price": 788.0,
+      "price": 788,
       "stock": 33
     },
     {
       "_id": "148",
       "title": "[Engineering] Fluid Mechanics (Data Science)",
       "author": "Boylestad & Nashelsky",
-      "price": 1236.0,
+      "price": 1236,
       "stock": 18
     },
     {
       "_id": "149",
       "title": "[Engineering] Digital Signal Processing (Robotics)",
       "author": "Tanenbaum & Wetherall",
-      "price": 551.0,
+      "price": 551,
       "stock": 28
     },
     {
       "_id": "150",
       "title": "[Engineering] Control Systems (Chemical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 1122.0,
+      "price": 1122,
       "stock": 24
     },
     {
       "_id": "151",
       "title": "[Engineering] VLSI Design (Computer Science)",
       "author": "Dr. B.S. Grewal",
-      "price": 878.0,
+      "price": 878,
       "stock": 25
     },
     {
       "_id": "152",
       "title": "[Engineering] Structural Analysis (Mechanical Engg.)",
       "author": "Dr. B.S. Grewal",
-      "price": 573.0,
+      "price": 573,
       "stock": 23
     },
     {
       "_id": "153",
       "title": "[Engineering] Object Oriented Programming (Civil Engg.)",
       "author": "Tanenbaum & Wetherall",
-      "price": 799.0,
+      "price": 799,
       "stock": 11
     },
     {
       "_id": "154",
       "title": "[Engineering] Operating Systems (Electrical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 640.0,
+      "price": 640,
       "stock": 33
     },
     {
       "_id": "155",
       "title": "[Engineering] Computer Networks (Electronics & Comm.)",
       "author": "Korth & Sudarshan",
-      "price": 801.0,
+      "price": 801,
       "stock": 10
     },
     {
       "_id": "156",
       "title": "[Engineering] Database Management Systems (Information Technology)",
       "author": "Dr. R.K. Bansal",
-      "price": 691.0,
+      "price": 691,
       "stock": 26
     },
     {
       "_id": "157",
       "title": "[Engineering] Heat Transfer (AI & Machine Learning)",
       "author": "Tanenbaum & Wetherall",
-      "price": 582.0,
+      "price": 582,
       "stock": 35
     },
     {
       "_id": "158",
       "title": "[Engineering] Machine Design (Data Science)",
       "author": "Dr. R.K. Bansal",
-      "price": 1089.0,
+      "price": 1089,
       "stock": 35
     },
     {
       "_id": "159",
       "title": "[Engineering] Electric Machines (Robotics)",
       "author": "Boylestad & Nashelsky",
-      "price": 959.0,
+      "price": 959,
       "stock": 14
     },
     {
       "_id": "160",
       "title": "[Engineering] Theory of Computation (Chemical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 1137.0,
+      "price": 1137,
       "stock": 24
     },
     {
       "_id": "161",
       "title": "[Engineering] Data Structures & Algorithms (Computer Science)",
       "author": "Korth & Sudarshan",
-      "price": 523.0,
+      "price": 523,
       "stock": 35
     },
     {
       "_id": "162",
       "title": "[Engineering] Thermodynamics (Mechanical Engg.)",
       "author": "Dr. B.S. Grewal",
-      "price": 582.0,
+      "price": 582,
       "stock": 26
     },
     {
       "_id": "163",
       "title": "[Engineering] Fluid Mechanics (Civil Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 840.0,
+      "price": 840,
       "stock": 17
     },
     {
       "_id": "164",
       "title": "[Engineering] Digital Signal Processing (Electrical Engg.)",
       "author": "Boylestad & Nashelsky",
-      "price": 710.0,
+      "price": 710,
       "stock": 13
     },
     {
       "_id": "165",
       "title": "[Engineering] Control Systems (Electronics & Comm.)",
       "author": "Tanenbaum & Wetherall",
-      "price": 1079.0,
+      "price": 1079,
       "stock": 15
     },
     {
       "_id": "166",
       "title": "[Engineering] VLSI Design (Information Technology)",
       "author": "Dr. B.S. Grewal",
-      "price": 1173.0,
+      "price": 1173,
       "stock": 20
     },
     {
       "_id": "167",
       "title": "[Engineering] Structural Analysis (AI & Machine Learning)",
       "author": "R.S. Khurmi",
-      "price": 1171.0,
+      "price": 1171,
       "stock": 10
     },
     {
       "_id": "168",
       "title": "[Engineering] Object Oriented Programming (Data Science)",
       "author": "Tanenbaum & Wetherall",
-      "price": 671.0,
+      "price": 671,
       "stock": 33
     },
     {
       "_id": "169",
       "title": "[Engineering] Operating Systems (Robotics)",
       "author": "Tanenbaum & Wetherall",
-      "price": 767.0,
+      "price": 767,
       "stock": 20
     },
     {
       "_id": "170",
       "title": "[Engineering] Computer Networks (Chemical Engg.)",
       "author": "Tanenbaum & Wetherall",
-      "price": 601.0,
+      "price": 601,
       "stock": 28
     },
     {
       "_id": "171",
       "title": "[Engineering] Database Management Systems (Computer Science)",
       "author": "R.S. Khurmi",
-      "price": 476.0,
+      "price": 476,
       "stock": 23
     },
     {
       "_id": "172",
       "title": "[Engineering] Heat Transfer (Mechanical Engg.)",
       "author": "Dr. R.K. Bansal",
-      "price": 837.0,
+      "price": 837,
       "stock": 30
     },
     {
       "_id": "173",
       "title": "[Engineering] Machine Design (Civil Engg.)",
       "author": "Dr. B.S. Grewal",
-      "price": 1049.0,
+      "price": 1049,
       "stock": 24
     },
     {
       "_id": "174",
       "title": "[Engineering] Electric Machines (Electrical Engg.)",
       "author": "Dr. R.K. Bansal",
-      "price": 926.0,
+      "price": 926,
       "stock": 14
     },
     {
       "_id": "175",
       "title": "[Engineering] Theory of Computation (Electronics & Comm.)",
       "author": "Korth & Sudarshan",
-      "price": 691.0,
+      "price": 691,
       "stock": 19
     },
     {
       "_id": "176",
       "title": "[Engineering] Data Structures & Algorithms (Information Technology)",
       "author": "Tanenbaum & Wetherall",
-      "price": 947.0,
+      "price": 947,
       "stock": 15
     },
     {
       "_id": "177",
       "title": "[Engineering] Thermodynamics (AI & Machine Learning)",
       "author": "R.S. Khurmi",
-      "price": 866.0,
+      "price": 866,
       "stock": 17
     },
     {
       "_id": "178",
       "title": "[Engineering] Fluid Mechanics (Data Science)",
       "author": "R.S. Khurmi",
-      "price": 1227.0,
+      "price": 1227,
       "stock": 16
     },
     {
       "_id": "179",
       "title": "[Engineering] Digital Signal Processing (Robotics)",
       "author": "R.S. Khurmi",
-      "price": 1088.0,
+      "price": 1088,
       "stock": 28
     },
     {
       "_id": "180",
       "title": "[Engineering] Control Systems (Chemical Engg.)",
       "author": "Dr. B.S. Grewal",
-      "price": 1205.0,
+      "price": 1205,
       "stock": 24
     },
     {
       "_id": "181",
       "title": "[Engineering] VLSI Design (Computer Science)",
       "author": "Dr. R.K. Bansal",
-      "price": 1045.0,
+      "price": 1045,
       "stock": 12
     },
     {
       "_id": "182",
       "title": "[Engineering] Structural Analysis (Mechanical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 1176.0,
+      "price": 1176,
       "stock": 17
     },
     {
       "_id": "183",
       "title": "[Engineering] Object Oriented Programming (Civil Engg.)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 899.0,
+      "price": 899,
       "stock": 23
     },
     {
       "_id": "184",
       "title": "[Engineering] Operating Systems (Electrical Engg.)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 856.0,
+      "price": 856,
       "stock": 29
     },
     {
       "_id": "185",
       "title": "[Engineering] Computer Networks (Electronics & Comm.)",
       "author": "R.S. Khurmi",
-      "price": 655.0,
+      "price": 655,
       "stock": 30
     },
     {
       "_id": "186",
       "title": "[Engineering] Database Management Systems (Information Technology)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 1065.0,
+      "price": 1065,
       "stock": 29
     },
     {
       "_id": "187",
       "title": "[Engineering] Heat Transfer (AI & Machine Learning)",
       "author": "Korth & Sudarshan",
-      "price": 947.0,
+      "price": 947,
       "stock": 34
     },
     {
       "_id": "188",
       "title": "[Engineering] Machine Design (Data Science)",
       "author": "Dr. B.S. Grewal",
-      "price": 1074.0,
+      "price": 1074,
       "stock": 14
     },
     {
       "_id": "189",
       "title": "[Engineering] Electric Machines (Robotics)",
       "author": "Korth & Sudarshan",
-      "price": 490.0,
+      "price": 490,
       "stock": 19
     },
     {
       "_id": "190",
       "title": "[Engineering] Theory of Computation (Chemical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 856.0,
+      "price": 856,
       "stock": 17
     },
     {
       "_id": "191",
       "title": "[Engineering] Data Structures & Algorithms (Computer Science)",
       "author": "Boylestad & Nashelsky",
-      "price": 903.0,
+      "price": 903,
       "stock": 23
     },
     {
       "_id": "192",
       "title": "[Engineering] Thermodynamics (Mechanical Engg.)",
       "author": "Dr. B.S. Grewal",
-      "price": 739.0,
+      "price": 739,
       "stock": 21
     },
     {
       "_id": "193",
       "title": "[Engineering] Fluid Mechanics (Civil Engg.)",
       "author": "Cormen, Leiserson, Rivest",
-      "price": 879.0,
+      "price": 879,
       "stock": 13
     },
     {
       "_id": "194",
       "title": "[Engineering] Digital Signal Processing (Electrical Engg.)",
       "author": "Dr. R.K. Bansal",
-      "price": 817.0,
+      "price": 817,
       "stock": 19
     },
     {
       "_id": "195",
       "title": "[Engineering] Control Systems (Electronics & Comm.)",
       "author": "Boylestad & Nashelsky",
-      "price": 672.0,
+      "price": 672,
       "stock": 15
     },
     {
       "_id": "196",
       "title": "[Engineering] VLSI Design (Information Technology)",
       "author": "Tanenbaum & Wetherall",
-      "price": 773.0,
+      "price": 773,
       "stock": 34
     },
     {
       "_id": "197",
       "title": "[Engineering] Structural Analysis (AI & Machine Learning)",
       "author": "Boylestad & Nashelsky",
-      "price": 724.0,
+      "price": 724,
       "stock": 23
     },
     {
       "_id": "198",
       "title": "[Engineering] Object Oriented Programming (Data Science)",
       "author": "Dr. R.K. Bansal",
-      "price": 866.0,
+      "price": 866,
       "stock": 28
     },
     {
       "_id": "199",
       "title": "[Engineering] Operating Systems (Robotics)",
       "author": "R.S. Khurmi",
-      "price": 649.0,
+      "price": 649,
       "stock": 31
     },
     {
       "_id": "200",
       "title": "[Engineering] Computer Networks (Chemical Engg.)",
       "author": "Korth & Sudarshan",
-      "price": 1109.0,
+      "price": 1109,
       "stock": 18
     },
     {
       "_id": "201",
       "title": "[Medical] Textbook of Human Anatomy",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1776.0,
+      "price": 1776,
       "stock": 23
     },
     {
       "_id": "202",
       "title": "[Medical] Essentials of Medical Physiology",
       "author": "K.D. Tripathi",
-      "price": 1647.0,
+      "price": 1647,
       "stock": 14
     },
     {
       "_id": "203",
       "title": "[Medical] Principles of Biochemistry",
       "author": "Harsh Mohan",
-      "price": 1381.0,
-      "stock": 6
+      "price": 1381,
+      "stock": 10
     },
     {
       "_id": "204",
       "title": "[Medical] Handbook of Pathology",
       "author": "Ananthanarayan & Paniker",
-      "price": 2227.0,
+      "price": 2227,
       "stock": 19
     },
     {
       "_id": "205",
       "title": "[Medical] Clinical Atlas of Pharmacology",
       "author": "Ananthanarayan & Paniker",
-      "price": 2431.0,
+      "price": 2431,
       "stock": 16
     },
     {
       "_id": "206",
       "title": "[Medical] Illustrated Guide to Microbiology",
       "author": "Davidson",
-      "price": 1346.0,
+      "price": 1346,
       "stock": 16
     },
     {
       "_id": "207",
       "title": "[Medical] Textbook of Forensic Medicine",
       "author": "Harsh Mohan",
-      "price": 1253.0,
+      "price": 1253,
       "stock": 14
     },
     {
       "_id": "208",
       "title": "[Medical] Essentials of Community Medicine",
       "author": "Davidson",
-      "price": 2043.0,
+      "price": 2043,
       "stock": 23
     },
     {
       "_id": "209",
       "title": "[Medical] Principles of General Medicine",
       "author": "Bailey & Love",
-      "price": 1769.0,
+      "price": 1769,
       "stock": 24
     },
     {
       "_id": "210",
       "title": "[Medical] Handbook of General Surgery",
       "author": "K.D. Tripathi",
-      "price": 1869.0,
+      "price": 1869,
       "stock": 22
     },
     {
       "_id": "211",
       "title": "[Medical] Clinical Atlas of Pediatrics",
       "author": "Harsh Mohan",
-      "price": 984.0,
+      "price": 984,
       "stock": 18
     },
     {
       "_id": "212",
       "title": "[Medical] Illustrated Guide to Obstetrics & Gynecology",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1384.0,
+      "price": 1384,
       "stock": 23
     },
     {
       "_id": "213",
       "title": "[Medical] Textbook of Ophthalmology",
       "author": "Robbins & Cotran",
-      "price": 2171.0,
-      "stock": 7
+      "price": 2171,
+      "stock": 10
     },
     {
       "_id": "214",
       "title": "[Medical] Essentials of ENT",
       "author": "Dr. B.D. Chaurasia",
-      "price": 2431.0,
+      "price": 2431,
       "stock": 25
     },
     {
       "_id": "215",
       "title": "[Medical] Principles of Dermatology",
       "author": "Guyton & Hall",
-      "price": 1296.0,
+      "price": 1296,
       "stock": 20
     },
     {
       "_id": "216",
       "title": "[Medical] Handbook of Radiology",
       "author": "Harsh Mohan",
-      "price": 2132.0,
-      "stock": 7
+      "price": 2132,
+      "stock": 10
     },
     {
       "_id": "217",
       "title": "[Medical] Clinical Atlas of Orthopedics",
       "author": "Robbins & Cotran",
-      "price": 1703.0,
+      "price": 1703,
       "stock": 13
     },
     {
       "_id": "218",
       "title": "[Medical] Illustrated Guide to Cardiology",
       "author": "Harsh Mohan",
-      "price": 1155.0,
+      "price": 1155,
       "stock": 17
     },
     {
       "_id": "219",
       "title": "[Medical] Textbook of Neurology",
       "author": "Davidson",
-      "price": 1871.0,
+      "price": 1871,
       "stock": 20
     },
     {
       "_id": "220",
       "title": "[Medical] Essentials of Human Anatomy",
       "author": "Harsh Mohan",
-      "price": 2267.0,
+      "price": 2267,
       "stock": 22
     },
     {
       "_id": "221",
       "title": "[Medical] Principles of Medical Physiology",
       "author": "Bailey & Love",
-      "price": 2145.0,
+      "price": 2145,
       "stock": 18
     },
     {
       "_id": "222",
       "title": "[Medical] Handbook of Biochemistry",
       "author": "K.D. Tripathi",
-      "price": 835.0,
+      "price": 835,
       "stock": 24
     },
     {
       "_id": "223",
       "title": "[Medical] Clinical Atlas of Pathology",
       "author": "Robbins & Cotran",
-      "price": 2174.0,
+      "price": 2174,
       "stock": 11
     },
     {
       "_id": "224",
       "title": "[Medical] Illustrated Guide to Pharmacology",
       "author": "Ananthanarayan & Paniker",
-      "price": 1338.0,
+      "price": 1338,
       "stock": 20
     },
     {
       "_id": "225",
       "title": "[Medical] Textbook of Microbiology",
       "author": "Harsh Mohan",
-      "price": 1775.0,
+      "price": 1775,
       "stock": 16
     },
     {
       "_id": "226",
       "title": "[Medical] Essentials of Forensic Medicine",
       "author": "Bailey & Love",
-      "price": 776.0,
-      "stock": 8
+      "price": 776,
+      "stock": 10
     },
     {
       "_id": "227",
       "title": "[Medical] Principles of Community Medicine",
       "author": "Robbins & Cotran",
-      "price": 1818.0,
+      "price": 1818,
       "stock": 23
     },
     {
       "_id": "228",
       "title": "[Medical] Handbook of General Medicine",
       "author": "K.D. Tripathi",
-      "price": 2260.0,
+      "price": 2260,
       "stock": 14
     },
     {
       "_id": "229",
       "title": "[Medical] Clinical Atlas of General Surgery",
       "author": "Robbins & Cotran",
-      "price": 1538.0,
-      "stock": 5
+      "price": 1538,
+      "stock": 10
     },
     {
       "_id": "230",
       "title": "[Medical] Illustrated Guide to Pediatrics",
       "author": "Bailey & Love",
-      "price": 1515.0,
+      "price": 1515,
       "stock": 22
     },
     {
       "_id": "231",
       "title": "[Medical] Textbook of Obstetrics & Gynecology",
       "author": "Harsh Mohan",
-      "price": 750.0,
-      "stock": 9
+      "price": 750,
+      "stock": 10
     },
     {
       "_id": "232",
       "title": "[Medical] Essentials of Ophthalmology",
       "author": "Davidson",
-      "price": 2267.0,
+      "price": 2267,
       "stock": 12
     },
     {
       "_id": "233",
       "title": "[Medical] Principles of ENT",
       "author": "Guyton & Hall",
-      "price": 2126.0,
-      "stock": 6
+      "price": 2126,
+      "stock": 10
     },
     {
       "_id": "234",
       "title": "[Medical] Handbook of Dermatology",
       "author": "Harsh Mohan",
-      "price": 965.0,
+      "price": 965,
       "stock": 17
     },
     {
       "_id": "235",
       "title": "[Medical] Clinical Atlas of Radiology",
       "author": "Guyton & Hall",
-      "price": 2428.0,
+      "price": 2428,
       "stock": 20
     },
     {
       "_id": "236",
       "title": "[Medical] Illustrated Guide to Orthopedics",
       "author": "Davidson",
-      "price": 1341.0,
+      "price": 1341,
       "stock": 19
     },
     {
       "_id": "237",
       "title": "[Medical] Textbook of Cardiology",
       "author": "Robbins & Cotran",
-      "price": 2408.0,
+      "price": 2408,
       "stock": 15
     },
     {
       "_id": "238",
       "title": "[Medical] Essentials of Neurology",
       "author": "Davidson",
-      "price": 1325.0,
+      "price": 1325,
       "stock": 16
     },
     {
       "_id": "239",
       "title": "[Medical] Principles of Human Anatomy",
       "author": "Harsh Mohan",
-      "price": 1855.0,
+      "price": 1855,
       "stock": 17
     },
     {
       "_id": "240",
       "title": "[Medical] Handbook of Medical Physiology",
       "author": "Guyton & Hall",
-      "price": 1574.0,
+      "price": 1574,
       "stock": 24
     },
     {
       "_id": "241",
       "title": "[Medical] Clinical Atlas of Biochemistry",
       "author": "Dr. B.D. Chaurasia",
-      "price": 2035.0,
+      "price": 2035,
       "stock": 19
     },
     {
       "_id": "242",
       "title": "[Medical] Illustrated Guide to Pathology",
       "author": "Bailey & Love",
-      "price": 856.0,
-      "stock": 5
+      "price": 856,
+      "stock": 10
     },
     {
       "_id": "243",
       "title": "[Medical] Textbook of Pharmacology",
       "author": "K.D. Tripathi",
-      "price": 2131.0,
+      "price": 2131,
       "stock": 23
     },
     {
       "_id": "244",
       "title": "[Medical] Essentials of Microbiology",
       "author": "Guyton & Hall",
-      "price": 1652.0,
-      "stock": 8
+      "price": 1652,
+      "stock": 10
     },
     {
       "_id": "245",
       "title": "[Medical] Principles of Forensic Medicine",
       "author": "Harsh Mohan",
-      "price": 2021.0,
+      "price": 2021,
       "stock": 17
     },
     {
       "_id": "246",
       "title": "[Medical] Handbook of Community Medicine",
       "author": "Davidson",
-      "price": 2072.0,
+      "price": 2072,
       "stock": 17
     },
     {
       "_id": "247",
       "title": "[Medical] Clinical Atlas of General Medicine",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1711.0,
-      "stock": 6
+      "price": 1711,
+      "stock": 10
     },
     {
       "_id": "248",
       "title": "[Medical] Illustrated Guide to General Surgery",
       "author": "Guyton & Hall",
-      "price": 2446.0,
-      "stock": 9
+      "price": 2446,
+      "stock": 10
     },
     {
       "_id": "249",
       "title": "[Medical] Textbook of Pediatrics",
       "author": "Robbins & Cotran",
-      "price": 1960.0,
-      "stock": 5
+      "price": 1960,
+      "stock": 10
     },
     {
       "_id": "250",
       "title": "[Medical] Essentials of Obstetrics & Gynecology",
       "author": "Robbins & Cotran",
-      "price": 993.0,
+      "price": 993,
       "stock": 22
     },
     {
       "_id": "251",
       "title": "[Medical] Principles of Ophthalmology",
       "author": "Davidson",
-      "price": 2094.0,
-      "stock": 5
+      "price": 2094,
+      "stock": 10
     },
     {
       "_id": "252",
       "title": "[Medical] Handbook of ENT",
       "author": "Bailey & Love",
-      "price": 1127.0,
+      "price": 1127,
       "stock": 15
     },
     {
       "_id": "253",
       "title": "[Medical] Clinical Atlas of Dermatology",
       "author": "Harsh Mohan",
-      "price": 1833.0,
+      "price": 1833,
       "stock": 24
     },
     {
       "_id": "254",
       "title": "[Medical] Illustrated Guide to Radiology",
       "author": "Harsh Mohan",
-      "price": 2207.0,
+      "price": 2207,
       "stock": 17
     },
     {
       "_id": "255",
       "title": "[Medical] Textbook of Orthopedics",
       "author": "K.D. Tripathi",
-      "price": 1968.0,
+      "price": 1968,
       "stock": 17
     },
     {
       "_id": "256",
       "title": "[Medical] Essentials of Cardiology",
       "author": "Ananthanarayan & Paniker",
-      "price": 1007.0,
-      "stock": 5
+      "price": 1007,
+      "stock": 10
     },
     {
       "_id": "257",
       "title": "[Medical] Principles of Neurology",
       "author": "K.D. Tripathi",
-      "price": 2119.0,
+      "price": 2119,
       "stock": 24
     },
     {
       "_id": "258",
       "title": "[Medical] Handbook of Human Anatomy",
       "author": "Bailey & Love",
-      "price": 2354.0,
+      "price": 2354,
       "stock": 13
     },
     {
       "_id": "259",
       "title": "[Medical] Clinical Atlas of Medical Physiology",
       "author": "Bailey & Love",
-      "price": 2307.0,
+      "price": 2307,
       "stock": 15
     },
     {
       "_id": "260",
       "title": "[Medical] Illustrated Guide to Biochemistry",
       "author": "Robbins & Cotran",
-      "price": 768.0,
+      "price": 768,
       "stock": 20
     },
     {
       "_id": "261",
       "title": "[Medical] Textbook of Pathology",
       "author": "Harsh Mohan",
-      "price": 1224.0,
+      "price": 1224,
       "stock": 16
     },
     {
       "_id": "262",
       "title": "[Medical] Essentials of Pharmacology",
       "author": "Davidson",
-      "price": 2083.0,
+      "price": 2083,
       "stock": 12
     },
     {
       "_id": "263",
       "title": "[Medical] Principles of Microbiology",
       "author": "Harsh Mohan",
-      "price": 1072.0,
+      "price": 1072,
       "stock": 15
     },
     {
       "_id": "264",
       "title": "[Medical] Handbook of Forensic Medicine",
       "author": "Bailey & Love",
-      "price": 2365.0,
-      "stock": 7
+      "price": 2365,
+      "stock": 10
     },
     {
       "_id": "265",
       "title": "[Medical] Clinical Atlas of Community Medicine",
       "author": "Guyton & Hall",
-      "price": 1093.0,
-      "stock": 7
+      "price": 1093,
+      "stock": 10
     },
     {
       "_id": "266",
       "title": "[Medical] Illustrated Guide to General Medicine",
       "author": "Bailey & Love",
-      "price": 1133.0,
+      "price": 1133,
       "stock": 24
     },
     {
       "_id": "267",
       "title": "[Medical] Textbook of General Surgery",
       "author": "Harsh Mohan",
-      "price": 1106.0,
+      "price": 1106,
       "stock": 12
     },
     {
       "_id": "268",
       "title": "[Medical] Essentials of Pediatrics",
       "author": "Bailey & Love",
-      "price": 1491.0,
-      "stock": 8
+      "price": 1491,
+      "stock": 10
     },
     {
       "_id": "269",
       "title": "[Medical] Principles of Obstetrics & Gynecology",
       "author": "Harsh Mohan",
-      "price": 2272.0,
+      "price": 2272,
       "stock": 22
     },
     {
       "_id": "270",
       "title": "[Medical] Handbook of Ophthalmology",
       "author": "Bailey & Love",
-      "price": 1430.0,
+      "price": 1430,
       "stock": 25
     },
     {
       "_id": "271",
       "title": "[Medical] Clinical Atlas of ENT",
       "author": "Ananthanarayan & Paniker",
-      "price": 1550.0,
+      "price": 1550,
       "stock": 10
     },
     {
       "_id": "272",
       "title": "[Medical] Illustrated Guide to Dermatology",
       "author": "Bailey & Love",
-      "price": 2342.0,
+      "price": 2342,
       "stock": 13
     },
     {
       "_id": "273",
       "title": "[Medical] Textbook of Radiology",
       "author": "Ananthanarayan & Paniker",
-      "price": 1197.0,
+      "price": 1197,
       "stock": 11
     },
     {
       "_id": "274",
       "title": "[Medical] Essentials of Orthopedics",
       "author": "Ananthanarayan & Paniker",
-      "price": 1273.0,
+      "price": 1273,
       "stock": 11
     },
     {
       "_id": "275",
       "title": "[Medical] Principles of Cardiology",
       "author": "Bailey & Love",
-      "price": 1790.0,
+      "price": 1790,
       "stock": 14
     },
     {
       "_id": "276",
       "title": "[Medical] Handbook of Neurology",
       "author": "Dr. B.D. Chaurasia",
-      "price": 2327.0,
+      "price": 2327,
       "stock": 20
     },
     {
       "_id": "277",
       "title": "[Medical] Clinical Atlas of Human Anatomy",
       "author": "Robbins & Cotran",
-      "price": 1618.0,
+      "price": 1618,
       "stock": 21
     },
     {
       "_id": "278",
       "title": "[Medical] Illustrated Guide to Medical Physiology",
       "author": "Bailey & Love",
-      "price": 1832.0,
+      "price": 1832,
       "stock": 25
     },
     {
       "_id": "279",
       "title": "[Medical] Textbook of Biochemistry",
       "author": "Guyton & Hall",
-      "price": 1251.0,
+      "price": 1251,
       "stock": 24
     },
     {
       "_id": "280",
       "title": "[Medical] Essentials of Pathology",
       "author": "Ananthanarayan & Paniker",
-      "price": 895.0,
+      "price": 895,
       "stock": 12
     },
     {
       "_id": "281",
       "title": "[Medical] Principles of Pharmacology",
       "author": "Robbins & Cotran",
-      "price": 834.0,
+      "price": 834,
       "stock": 13
     },
     {
       "_id": "282",
       "title": "[Medical] Handbook of Microbiology",
       "author": "Bailey & Love",
-      "price": 880.0,
+      "price": 880,
       "stock": 11
     },
     {
       "_id": "283",
       "title": "[Medical] Clinical Atlas of Forensic Medicine",
       "author": "Bailey & Love",
-      "price": 1207.0,
+      "price": 1207,
       "stock": 19
     },
     {
       "_id": "284",
       "title": "[Medical] Illustrated Guide to Community Medicine",
       "author": "Bailey & Love",
-      "price": 2236.0,
+      "price": 2236,
       "stock": 16
     },
     {
       "_id": "285",
       "title": "[Medical] Textbook of General Medicine",
       "author": "Guyton & Hall",
-      "price": 1111.0,
+      "price": 1111,
       "stock": 25
     },
     {
       "_id": "286",
       "title": "[Medical] Essentials of General Surgery",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1708.0,
+      "price": 1708,
       "stock": 13
     },
     {
       "_id": "287",
       "title": "[Medical] Principles of Pediatrics",
       "author": "Harsh Mohan",
-      "price": 985.0,
+      "price": 985,
       "stock": 17
     },
     {
       "_id": "288",
       "title": "[Medical] Handbook of Obstetrics & Gynecology",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1079.0,
-      "stock": 6
+      "price": 1079,
+      "stock": 10
     },
     {
       "_id": "289",
       "title": "[Medical] Clinical Atlas of Ophthalmology",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1786.0,
+      "price": 1786,
       "stock": 24
     },
     {
       "_id": "290",
       "title": "[Medical] Illustrated Guide to ENT",
       "author": "Bailey & Love",
-      "price": 2454.0,
+      "price": 2454,
       "stock": 16
     },
     {
       "_id": "291",
       "title": "[Medical] Textbook of Dermatology",
       "author": "Dr. B.D. Chaurasia",
-      "price": 1097.0,
-      "stock": 5
+      "price": 1097,
+      "stock": 10
     },
     {
       "_id": "292",
       "title": "[Medical] Essentials of Radiology",
       "author": "Davidson",
-      "price": 1744.0,
+      "price": 1744,
       "stock": 20
     },
     {
       "_id": "293",
       "title": "[Medical] Principles of Orthopedics",
       "author": "Harsh Mohan",
-      "price": 2457.0,
-      "stock": 6
+      "price": 2457,
+      "stock": 18
     },
     {
       "_id": "294",
       "title": "[Medical] Handbook of Cardiology",
       "author": "Bailey & Love",
-      "price": 1621.0,
+      "price": 1621,
       "stock": 16
     },
     {
       "_id": "295",
       "title": "[Medical] Clinical Atlas of Neurology",
       "author": "Davidson",
-      "price": 1473.0,
+      "price": 1473,
       "stock": 10
     },
     {
       "_id": "296",
       "title": "[Medical] Illustrated Guide to Human Anatomy",
       "author": "Guyton & Hall",
-      "price": 1579.0,
+      "price": 1579,
       "stock": 14
     },
     {
       "_id": "297",
       "title": "[Medical] Textbook of Medical Physiology",
       "author": "Ananthanarayan & Paniker",
-      "price": 2164.0,
+      "price": 2164,
       "stock": 13
     },
     {
       "_id": "298",
       "title": "[Medical] Essentials of Biochemistry",
       "author": "K.D. Tripathi",
-      "price": 1367.0,
+      "price": 1367,
       "stock": 17
     },
     {
       "_id": "299",
       "title": "[Medical] Principles of Pathology",
       "author": "K.D. Tripathi",
-      "price": 1978.0,
+      "price": 1978,
       "stock": 25
     },
     {
       "_id": "300",
       "title": "[Medical] Handbook of Pharmacology",
       "author": "Ananthanarayan & Paniker",
-      "price": 2421.0,
-      "stock": 5
+      "price": 2421,
+      "stock": 30
     }
   ],
   "sales": [
@@ -2127,12 +2137,12 @@
         {
           "bookId": "1",
           "title": "[School] Mathematics - Class 1",
-          "price": 233.0,
+          "price": 233,
           "quantity": 1,
-          "subtotal": 233.0
+          "subtotal": 233
         }
       ],
-      "totalAmount": 233.0,
+      "totalAmount": 233,
       "paymentMethod": "QR Code Scan",
       "paymentStatus": "COMPLETED",
       "createdAt": "2026-07-25T02:48:07.096660"
@@ -2145,12 +2155,12 @@
         {
           "bookId": "1",
           "title": "[School] Mathematics - Class 1",
-          "price": 233.0,
+          "price": 233,
           "quantity": 1,
-          "subtotal": 233.0
+          "subtotal": 233
         }
       ],
-      "totalAmount": 233.0,
+      "totalAmount": 233,
       "paymentMethod": "QR Code Scan",
       "paymentStatus": "COMPLETED",
       "createdAt": "2026-07-25T02:49:12.952012"
@@ -2164,18 +2174,146 @@
         {
           "bookId": "126",
           "title": "[Engineering] Database Management Systems (Information Technology)",
-          "price": 461.0,
+          "price": 461,
           "quantity": 1,
-          "subtotal": 461.0
+          "subtotal": 461
         }
       ],
-      "subtotal": 461.0,
+      "subtotal": 461,
       "gstAmount": 23.05,
       "cstAmount": 9.22,
       "totalAmount": 493.27,
       "paymentMethod": "QR Code Scan",
       "paymentStatus": "COMPLETED",
       "createdAt": "2026-07-25T03:38:18.713350"
+    },
+    {
+      "_id": "SALE_1784996332459",
+      "customerName": "Dipu",
+      "customerPhone": "7978060795",
+      "customerAddress": "Angul",
+      "items": [
+        {
+          "bookId": "29",
+          "title": "[School] Mathematics - Class 5",
+          "price": 222,
+          "quantity": 1,
+          "subtotal": 222
+        }
+      ],
+      "subtotal": 222,
+      "gstAmount": 11.1,
+      "cstAmount": 4.44,
+      "totalAmount": 237.54,
+      "paymentMethod": "QR Code Scan",
+      "paymentStatus": "COMPLETED",
+      "createdAt": "2026-07-25T21:48:52.461428"
+    },
+    {
+      "_id": "SALE_1787603489549",
+      "customerName": "Jajati Keshori Mohanty",
+      "customerPhone": "7978060795",
+      "items": [
+        {
+          "bookId": "117",
+          "title": "[Engineering] Thermodynamics (AI & Machine Learning)",
+          "price": 766,
+          "quantity": 1,
+          "subtotal": 766
+        }
+      ],
+      "totalAmount": 819.62,
+      "paymentMethod": "QR Code Scan",
+      "paymentStatus": "COMPLETED",
+      "createdAt": "2026-08-24T20:31:29.549Z"
+    },
+    {
+      "_id": "SALE_1787603623443",
+      "customerName": "Test Customer",
+      "customerPhone": "9876543210",
+      "customerAddress": "123 Main St",
+      "items": [
+        {
+          "bookId": "1",
+          "title": "Test Book",
+          "price": 100,
+          "quantity": 2,
+          "subtotal": 200
+        }
+      ],
+      "subtotal": 200,
+      "gstAmount": 10,
+      "cstAmount": 4,
+      "totalAmount": 214,
+      "paymentMethod": "QR Code Scan",
+      "paymentStatus": "COMPLETED",
+      "createdAt": "2026-08-24T20:33:43.443Z"
+    },
+    {
+      "_id": "SALE_1787603665701",
+      "customerName": "Jajati Keshori Mohanty",
+      "customerPhone": "7978060795",
+      "customerAddress": "Sai Baba Temple Road Munnekollal\n002, K B Homes",
+      "items": [
+        {
+          "bookId": "6",
+          "title": "[School] English Grammar - Class 6",
+          "price": 220,
+          "quantity": 1,
+          "subtotal": 220
+        }
+      ],
+      "subtotal": 220,
+      "gstAmount": 11,
+      "cstAmount": 4.4,
+      "totalAmount": 235.4,
+      "paymentMethod": "QR Code Scan",
+      "paymentStatus": "COMPLETED",
+      "createdAt": "2026-08-24T20:34:25.701Z"
+    },
+    {
+      "_id": "SALE_1787603710574",
+      "customerName": "Jajati Keshori Mohanty",
+      "customerPhone": "7978060795",
+      "customerAddress": "Sai Baba Temple Road Munnekollal\n002, K B Homes",
+      "items": [
+        {
+          "bookId": "1",
+          "title": "[School] Mathematics - Class 1",
+          "price": 233,
+          "quantity": 1,
+          "subtotal": 233
+        }
+      ],
+      "subtotal": 233,
+      "gstAmount": 11.65,
+      "cstAmount": 4.66,
+      "totalAmount": 249.31,
+      "paymentMethod": "QR Code Scan",
+      "paymentStatus": "COMPLETED",
+      "createdAt": "2026-08-24T20:35:10.574Z"
+    },
+    {
+      "_id": "SALE_1787604376340",
+      "customerName": "Gayatri Das",
+      "customerPhone": "8342061342",
+      "customerAddress": "Sai Baba Temple Road Munnekollal\n002, K B Homes",
+      "items": [
+        {
+          "bookId": "1",
+          "title": "[School] Mathematics - Class 1",
+          "price": 233,
+          "quantity": 1,
+          "subtotal": 233
+        }
+      ],
+      "subtotal": 233,
+      "gstAmount": 11.65,
+      "cstAmount": 4.66,
+      "totalAmount": 249.31,
+      "paymentMethod": "QR Code Scan",
+      "paymentStatus": "COMPLETED",
+      "createdAt": "2026-08-24T20:46:16.340Z"
     }
   ]
 }

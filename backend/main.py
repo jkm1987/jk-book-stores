@@ -48,6 +48,10 @@ class UserAuth(BaseModel):
     username: str
     password: str
 
+class PasswordReset(BaseModel):
+    username: str
+    newPassword: str
+
 class Book(BaseModel):
     title: str
     author: str
@@ -99,7 +103,19 @@ def login(user: UserAuth):
     
     return {"token": f"py-token-{found['_id']}", "username": found["username"]}
 
+@app.post("/api/auth/reset-password")
+def reset_password(data: PasswordReset):
+    db = read_db()
+    user = next((u for u in db["users"] if u["username"] == data.username), None)
+    if not user:
+        raise HTTPException(status_code=404, detail="User not found")
+    
+    user["password"] = data.newPassword
+    write_db(db)
+    return {"message": "Password reset successfully"}
+
 # --- Book / Inventory Routes ---
+
 @app.get("/api/books")
 def get_books():
     db = read_db()
